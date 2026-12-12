@@ -1,6 +1,6 @@
 ---
 title: Nashville
 url: /nashville/
-latitude: 31.205
-longitude: -83.248
+latitude: 31.22
+longitude: -83.249
 ---

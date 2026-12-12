@@ -1,5 +1,5 @@
 ---
-title: "Vault and Valor Cards"
+title: "Vault & Valor Cards"
 url: /valdosta/vault-and-valor-cards/
 shop: games
 ---
