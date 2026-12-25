@@ -1,6 +1,6 @@
 ---
 title: Rocky Face
 url: /rocky-face/
-latitude: 34.806
-longitude: -85.031
+latitude: 34.829
+longitude: -85.045
 ---
